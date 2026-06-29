@@ -1,7 +1,7 @@
 const app=require('express')();
 
 app.get('/',(req,res)=>{
-    res.send('Hello World');
+    res.send("<b>Hello World</b>");
 });
 
 app.listen(3000,()=>{
